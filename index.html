@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Kabita Khatiwada — public health, nutrition, nursing leadership, research and development.">
+<title>Kabita Khatiwada | Professional Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#0f3329;--forest-2:#175040;--moss:#4f8466;--sage:#bcd5bd;--mint:#dcebd9;
+  --cream:#f6f4ec;--paper:#fffdf8;--ink:#14261f;--muted:#66776d;--line:#dfe5da;--gold:#d9c27a;
+  --serif:'Fraunces','Noto Serif Devanagari',Georgia,serif;
+  --sans:'DM Sans','Noto Sans Devanagari',system-ui,sans-serif;
+  --r:26px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.serif{font-family:var(--serif)}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--moss)}
+html[lang="ne"] .eyebrow,html[lang="ne"] .stat small,html[lang="ne"] .chip-label{letter-spacing:.04em;text-transform:none}
+h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0;letter-spacing:-.02em;line-height:1.08}
+h2.title{font-size:clamp(2.1rem,4.6vw,3.6rem);color:var(--forest);margin-top:12px}
+h2.title em{font-style:italic;color:var(--moss);font-weight:500}
+section{padding:96px 0}
+.lead{color:var(--muted);max-width:470px}
+
+/* NAV */
+.nav{position:fixed;top:14px;left:0;right:0;z-index:50}
+.nav-in{max-width:1200px;margin:0 auto 0;padding:0 14px}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(255,253,248,.78);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.9);box-shadow:0 10px 36px rgba(15,51,41,.1);border-radius:999px;padding:9px 10px 9px 22px}
+.logo{font-family:var(--serif);font-size:22px;font-weight:700;color:var(--forest)}
+.logo i{color:var(--moss);font-style:normal}
+.links{display:none;gap:24px;font-size:13px;font-weight:600;color:#496055}
+.links a:hover{color:var(--forest)}
+.right{display:flex;align-items:center;gap:8px}
+.lang{display:flex;background:var(--mint);border-radius:999px;padding:3px}
+.lang button{border:0;background:transparent;font:700 12px var(--sans);color:#35604b;padding:7px 11px;border-radius:999px;cursor:pointer;transition:.2s}
+.lang button:hover{background:rgba(255,255,255,.6)}
+.lang button[aria-pressed="true"]{background:var(--forest);color:#fff}
+.nav-cta{display:none;background:var(--forest);color:#fff;border-radius:999px;padding:10px 18px;font-size:12px;font-weight:700}
+.burger{border:0;background:none;font-size:22px;color:var(--forest);cursor:pointer;padding:4px 8px}
+.mobile{display:none;margin:8px 0 0;background:rgba(255,253,248,.96);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:24px;padding:18px 22px;box-shadow:0 14px 40px rgba(15,51,41,.12)}
+.mobile.open{display:grid;grid-template-columns:1fr 1fr;gap:14px;font-weight:600;font-size:15px;color:#35604b}
+@media(min-width:1024px){.links{display:flex}.nav-cta{display:inline-flex}.burger{display:none}.mobile{display:none!important}}
+@media(max-width:420px){.lang button{padding:6px 8px;font-size:11px}.logo{font-size:19px}.nav-bar{padding-left:16px}}
+
+/* HERO */
+.hero{background:radial-gradient(ellipse 60% 60% at 85% 15%,rgba(79,132,102,.55),transparent 60%),radial-gradient(ellipse 50% 50% at 0% 100%,rgba(188,213,189,.28),transparent 60%),linear-gradient(140deg,#0a281f,#134437 60%,#1a5a47);color:#fff;padding:150px 0 120px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;opacity:.07;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(to bottom,#000,transparent 85%);-webkit-mask-image:linear-gradient(to bottom,#000,transparent 85%)}
+.hero-grid{display:grid;gap:64px;align-items:center;position:relative}
+@media(min-width:960px){.hero-grid{grid-template-columns:1.1fr .9fr}}
+.tag{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);border-radius:999px;padding:8px 16px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#d6e8d3}
+html[lang="ne"] .tag{letter-spacing:.03em;text-transform:none;font-size:13px}
+.tag:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sage);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(188,213,189,.5)}50%{box-shadow:0 0 0 9px rgba(188,213,189,0)}}
+.hero h1{font-size:clamp(3.4rem,9vw,6.6rem);line-height:.96;margin:26px 0 26px;font-weight:500;letter-spacing:-.045em}
+.hero h1 span{display:block;font-style:italic;color:var(--sage)}
+.hero p.sub{font-size:clamp(1.05rem,2vw,1.28rem);color:rgba(255,255,255,.76);max-width:520px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:15px 26px;font-weight:700;font-size:14px;transition:.25s;cursor:pointer;border:1px solid transparent;font-family:var(--sans)}
+.btn:hover{transform:translateY(-3px)}
+.btn.main{background:var(--sage);color:var(--forest);box-shadow:0 10px 28px rgba(0,0,0,.2)}
+.btn.main:hover{background:#d7e9d0}
+.btn.ghost{border-color:rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.06)}
+.btn.ghost:hover{background:rgba(255,255,255,.16)}
+.btn.dark{background:var(--forest);color:#fff}
+.btn.dark:hover{background:var(--forest-2)}
+.btn.line{border-color:rgba(15,51,41,.28);color:var(--forest)}
+.btn.line:hover{background:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;max-width:520px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);border-radius:22px;overflow:hidden}
+.stat{padding:20px 18px}
+.stat+.stat{border-left:1px solid rgba(255,255,255,.15)}
+.stat b{display:block;font:600 2rem/1 var(--serif)}
+.stat b i{color:var(--sage);font-style:normal}
+.stat small{display:block;margin-top:8px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6);font-weight:600}
+
+.portrait-wrap{position:relative;max-width:470px;width:100%;margin:0 auto}
+.arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px 28px 28px;overflow:hidden;background:linear-gradient(160deg,#dcebd9,#8fb596);padding:10px;box-shadow:0 40px 90px rgba(0,0,0,.4)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:999px 999px 20px 20px;display:block}
+.fallback{display:none;position:absolute;inset:10px;border-radius:inherit;align-items:center;justify-content:center;text-align:center;color:var(--forest);background:#dcebd9;padding:30px;font-weight:600}
+.fallback b{display:block;font:600 5rem/1 var(--serif);margin-bottom:12px}
+.ring{position:absolute;inset:-18px;border:1px solid rgba(255,255,255,.22);border-radius:999px 999px 40px 40px;transform:rotate(-3deg);pointer-events:none}
+.float{position:absolute;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:20px;padding:14px 18px;box-shadow:0 18px 50px rgba(0,0,0,.25)}
+.float.pos{left:-14px;bottom:30px;max-width:230px}
+.float small{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#cfe6c9;font-weight:700}
+html[lang="ne"] .float small{letter-spacing:.03em;text-transform:none;font-size:12px}
+.float strong{display:block;font:600 1.05rem/1.25 var(--serif);margin-top:4px}
+.float span{display:block;font-size:12px;color:rgba(255,255,255,.7);margin-top:3px}
+.seal{position:absolute;top:34px;right:-14px;width:84px;height:84px;border-radius:50%;background:var(--gold);color:#3b3210;display:grid;place-items:center;text-align:center;font:700 10px/1.25 var(--sans);letter-spacing:.1em;text-transform:uppercase;box-shadow:0 12px 30px rgba(0,0,0,.25);transform:rotate(10deg)}
+@media(max-width:600px){.float.pos{left:6px}.seal{right:2px}}
+
+/* EXPERTISE */
+.head{display:flex;flex-direction:column;gap:22px;margin-bottom:54px}
+@media(min-width:800px){.head{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.bento{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:700px){.bento{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.bento{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:30px;position:relative;overflow:hidden;transition:.35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(15,51,41,.1);border-color:#c7d6c4}
+.card .num{position:absolute;top:18px;right:24px;font:600 3.2rem/1 var(--serif);color:#e8eee4}
+.ico{width:50px;height:50px;border-radius:16px;background:var(--mint);color:var(--forest-2);display:grid;place-items:center;font-size:21px;margin-bottom:24px}
+.card h3{font-size:1.3rem;margin-bottom:10px;position:relative}
+.card p{margin:0;color:var(--muted);font-size:14.5px;position:relative}
+.card.feature{background:var(--forest);color:#fff;border-color:var(--forest)}
+.card.feature .ico{background:rgba(255,255,255,.14);color:var(--sage)}
+.card.feature p{color:rgba(255,255,255,.72)}
+.card.feature .num{color:rgba(255,255,255,.08)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
+.chip{background:var(--mint);color:#2f5a45;border-radius:999px;padding:8px 16px;font-size:12px;font-weight:700}
+
+/* ABOUT */
+.about{background:var(--mint);position:relative;overflow:hidden}
+.about:before{content:"";position:absolute;right:-140px;top:-140px;width:400px;height:400px;border-radius:50%;border:1px solid #b9ceb8}
+.about-grid{display:grid;gap:60px;align-items:center;position:relative}
+@media(min-width:960px){.about-grid{grid-template-columns:.85fr 1.15fr}}
+.round{position:relative;width:min(86%,420px);margin:0 auto}
+.round .circle{aspect-ratio:1;border-radius:50%;overflow:hidden;background:#cfe0cd;box-shadow:0 30px 70px rgba(15,51,41,.2);position:relative}
+.round .circle img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.round:after{content:"";position:absolute;inset:-14px;border:1px solid #a8c2a9;border-radius:50%;pointer-events:none}
+.badge{position:absolute;right:-18px;bottom:6px;background:var(--paper);border-radius:20px;padding:14px 20px;box-shadow:0 18px 40px rgba(15,51,41,.15);z-index:2}
+.badge b{display:block;font:600 1.6rem/1 var(--serif);color:var(--forest)}
+.badge span{font-size:12px;color:var(--muted)}
+.about p{color:#5a6d63;margin:18px 0 0}
+.about p.big{font:500 clamp(1.25rem,2.4vw,1.55rem)/1.45 var(--serif);color:#27493a;margin-top:22px}
+.about .btns{margin-top:30px}
+
+/* EDUCATION */
+.edu{display:grid;gap:18px}
+@media(min-width:800px){.edu{grid-template-columns:repeat(2,1fr)}.edu .wide{grid-column:span 2}}
+.edu .card{padding:34px}
+.edu .wide{background:linear-gradient(135deg,#fff,#eef5ec)}
+.status{position:absolute;top:0;right:0;background:var(--mint);color:#28563b;border-bottom-left-radius:18px;padding:8px 16px;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+html[lang="ne"] .status{letter-spacing:.02em;text-transform:none;font-size:12px}
+.edu h3{font-size:1.55rem;color:var(--forest);margin-top:14px}
+.edu .muted{color:var(--muted);font-size:14.5px;margin:10px 0 0}
+.edu hr{border:0;height:1px;background:linear-gradient(90deg,transparent,#c3d3c3,transparent);margin:22px 0}
+
+/* EXPERIENCE */
+.exp{background:var(--paper)}
+.exp-grid{display:grid;gap:56px}
+@media(min-width:960px){.exp-grid{grid-template-columns:.7fr 1.3fr}.sticky{position:sticky;top:110px;align-self:start}}
+.tl{position:relative;margin:0;padding:0;list-style:none}
+.tl:before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--sage),#e5ece2)}
+.tl li{position:relative;padding:0 0 30px 44px}
+.tl li:last-child{padding-bottom:0}
+.tl li:before{content:"";position:absolute;left:4px;top:7px;width:16px;height:16px;border-radius:50%;background:var(--moss);border:4px solid var(--paper);box-shadow:0 0 0 2px var(--sage)}
+.tl li.now:before{background:var(--gold);box-shadow:0 0 0 2px var(--gold),0 0 0 8px rgba(217,194,122,.25)}
+.date{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--moss)}
+html[lang="ne"] .date{letter-spacing:.02em;text-transform:none;font-size:12.5px}
+.tl h3{font-size:1.25rem;color:var(--forest);margin:4px 0 4px}
+.tl p{margin:0;color:var(--muted);font-size:14px}
+.train{margin-top:80px}
+.train-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:28px}
+.train-head h3{font-size:clamp(1.6rem,3vw,2.2rem);color:var(--forest);margin-top:10px}
+.swipe{display:none;font-size:12px;font-weight:700;color:var(--moss);white-space:nowrap}
+.tgrid{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:1024px){.tgrid{grid-template-columns:repeat(3,1fr);gap:18px}}
+.tcard{background:var(--cream);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:18px;min-height:170px;transition:.3s;position:relative;overflow:hidden}
+.tcard:hover{transform:translateY(-5px);background:#fff;box-shadow:0 20px 44px rgba(15,51,41,.1);border-color:#c7d6c4}
+.tcard .tn{width:40px;height:40px;border-radius:13px;background:var(--mint);color:var(--forest-2);display:grid;place-items:center;font:600 .95rem var(--serif)}
+.tcard p{margin:0;font:600 1.02rem/1.35 var(--serif);color:var(--forest);letter-spacing:-.01em}
+.tcard p small{display:block;margin-top:8px;font:500 12.5px/1.4 var(--sans);color:var(--moss);letter-spacing:0}
+@media(max-width:767px){
+  .swipe{display:block}
+  .tgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -22px;padding:4px 22px 20px;scrollbar-width:thin;scrollbar-color:#9db99e transparent;-webkit-overflow-scrolling:touch}
+  .tcard{flex:0 0 78%;scroll-snap-align:start;min-height:180px}
+  .tgrid::after{content:"";flex:0 0 8px}
+}
+
+/* CONTACT */
+.contact-box{background:radial-gradient(ellipse 60% 70% at 90% 0%,rgba(79,132,102,.5),transparent 60%),linear-gradient(140deg,#0a281f,#154538 70%);color:#fff;border-radius:36px;padding:clamp(28px,6vw,64px);display:grid;gap:48px;position:relative;overflow:hidden}
+@media(min-width:960px){.contact-box{grid-template-columns:.85fr 1.15fr}}
+.contact-box h2{font-size:clamp(2.4rem,5vw,4rem);font-weight:500;margin-top:14px}
+.contact-box h2 em{color:var(--sage)}
+.contact-box .eyebrow{color:#c8e0c1}
+.contact-box .lead{color:rgba(255,255,255,.7);margin-top:22px}
+.info{margin-top:34px;display:grid;gap:20px;font-size:14.5px}
+.info small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#c8e0c1;font-weight:700;margin-bottom:3px}
+html[lang="ne"] .info small{letter-spacing:.03em;text-transform:none;font-size:12px}
+.info a{font-weight:600;word-break:break-all}
+.info a:hover{text-decoration:underline}
+form{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:28px;padding:clamp(22px,4vw,34px)}
+.row{display:grid;gap:16px}
+@media(min-width:600px){.row{grid-template-columns:1fr 1fr}}
+label{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-top:18px}
+.row label{margin-top:0}
+html[lang="ne"] label{letter-spacing:.02em;text-transform:none;font-size:13px}
+input,textarea{display:block;width:100%;margin-top:8px;font:500 14.5px var(--sans);color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:13px 16px;outline:none;transition:.2s}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,.45)}
+input:focus,textarea:focus{border-color:var(--sage);background:rgba(255,255,255,.14)}
+textarea{resize:vertical}
+form .btn{margin-top:24px;border:0}
+.note{font-size:12px;color:rgba(255,255,255,.55);margin:14px 0 0}
+
+/* CTA + FOOTER */
+.cta{padding:0 0 96px}
+.cta-in{background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:clamp(28px,5vw,54px);display:flex;flex-direction:column;gap:26px}
+@media(min-width:800px){.cta-in{flex-direction:row;align-items:center;justify-content:space-between}}
+.cta-in h2{font-size:clamp(1.8rem,3.4vw,2.6rem);color:var(--forest);margin-top:10px}
+.cta-in p{color:var(--muted);margin:10px 0 0}
+footer{background:#08241c;color:#fff;padding:56px 0 28px}
+.f-top{display:flex;flex-direction:column;gap:30px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.14)}
+@media(min-width:800px){.f-top{flex-direction:row;justify-content:space-between}}
+.f-name{font:600 1.9rem/1 var(--serif)}
+.f-name i{color:#b8d7a8;font-style:normal}
+.f-sub{color:rgba(255,255,255,.55);font-size:14px;margin-top:12px}
+.f-links{display:flex;flex-wrap:wrap;gap:12px 24px;font-size:14px;color:rgba(255,255,255,.65)}
+.f-links a:hover{color:#fff}
+.f-bot{display:flex;flex-direction:column;gap:8px;padding-top:22px;font-size:12px;color:rgba(255,255,255,.4)}
+@media(min-width:600px){.f-bot{flex-direction:row;justify-content:space-between}}
+
+/* Rectangular hero photo */
+.arch{border-radius:30px}
+.arch img{border-radius:22px}
+.ring{border-radius:40px;transform:rotate(-2.5deg)}
+
+/* Glassmorphism navbar — over hero (dark) */
+.nav-bar{background:linear-gradient(135deg,rgba(255,255,255,.22),rgba(255,255,255,.07));backdrop-filter:blur(28px) saturate(180%);-webkit-backdrop-filter:blur(28px) saturate(180%);border:1px solid rgba(255,255,255,.38);box-shadow:0 12px 40px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.1);transition:background .4s,border-color .4s,box-shadow .4s}
+.logo{color:#fff}.logo i{color:var(--sage)}
+.links{color:rgba(255,255,255,.88)}.links a:hover{color:#fff}
+.lang{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22)}
+.lang button{color:#fff}.lang button:hover{background:rgba(255,255,255,.2)}
+.lang button[aria-pressed="true"]{background:rgba(255,255,255,.94);color:var(--forest)}
+.nav-cta{background:var(--sage);color:var(--forest)}
+.burger{color:#fff}
+.mobile{background:linear-gradient(135deg,rgba(15,51,41,.62),rgba(15,51,41,.4));backdrop-filter:blur(28px) saturate(170%);-webkit-backdrop-filter:blur(28px) saturate(170%);border:1px solid rgba(255,255,255,.28);box-shadow:0 18px 50px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.35)}
+.mobile.open{color:#fff}
+/* after scrolling (light sections) */
+.nav.scrolled .nav-bar{background:linear-gradient(135deg,rgba(255,255,255,.72),rgba(255,255,255,.42));border-color:rgba(255,255,255,.85);box-shadow:0 12px 40px rgba(15,51,41,.16),inset 0 1px 0 #fff,inset 0 -1px 0 rgba(255,255,255,.4)}
+.nav.scrolled .logo{color:var(--forest)}.nav.scrolled .logo i{color:var(--moss)}
+.nav.scrolled .links{color:#3f5a4d}.nav.scrolled .links a:hover{color:var(--forest)}
+.nav.scrolled .lang{background:rgba(220,235,217,.7);border-color:rgba(255,255,255,.7)}
+.nav.scrolled .lang button{color:#35604b}.nav.scrolled .lang button:hover{background:rgba(255,255,255,.7)}
+.nav.scrolled .lang button[aria-pressed="true"]{background:var(--forest);color:#fff}
+.nav.scrolled .nav-cta{background:var(--forest);color:#fff}
+.nav.scrolled .burger{color:var(--forest)}
+.nav.scrolled .mobile{background:linear-gradient(135deg,rgba(255,255,255,.82),rgba(255,255,255,.6));border-color:rgba(255,255,255,.9);box-shadow:0 18px 50px rgba(15,51,41,.15),inset 0 1px 0 #fff}
+.nav.scrolled .mobile.open{color:#35604b}
+
+/* Custom cursor */
+.cur-dot,.cur-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:9999;opacity:0;border-radius:50%;mix-blend-mode:difference;transition:opacity .3s}
+.cur-dot{width:8px;height:8px;margin:-4px 0 0 -4px;background:#fff}
+.cur-ring{width:38px;height:38px;margin:-19px 0 0 -19px;border:1.5px solid #fff;transition:width .3s cubic-bezier(.2,.8,.2,1),height .3s cubic-bezier(.2,.8,.2,1),margin .3s cubic-bezier(.2,.8,.2,1),background .3s,opacity .3s}
+.cur-ring.hover{width:68px;height:68px;margin:-34px 0 0 -34px;background:rgba(255,255,255,.3)}
+.cur-ring.down{width:26px;height:26px;margin:-13px 0 0 -13px;background:rgba(255,255,255,.5)}
+.cur-ring.text{width:4px;height:44px;margin:-22px 0 0 -2px;border-radius:4px;background:#fff}
+html.has-cursor,html.has-cursor a,html.has-cursor button,html.has-cursor label,html.has-cursor select{cursor:none}
+html.has-cursor input,html.has-cursor textarea{cursor:text}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.tag:before{animation:none}html{scroll-behavior:auto}}
+.lang-fade{animation:lf .35s ease}
+@keyframes lf{from{opacity:.2}to{opacity:1}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+ <div class="nav-in">
+  <div class="nav-bar">
+   <a href="#home" class="logo" aria-label="Kabita Khatiwada">K<i>.</i>K</a>
+   <div class="links">
+    <a href="#home" data-i18n="nav_home">Home</a><a href="#skills" data-i18n="nav_expertise">Expertise</a><a href="#about" data-i18n="nav_about">About</a><a href="#education" data-i18n="nav_education">Education</a><a href="#experience" data-i18n="nav_experience">Experience</a><a href="#contact" data-i18n="nav_contact">Contact</a>
+   </div>
+   <div class="right">
+    <div class="lang" role="group" aria-label="Language" id="langSwitch">
+     <button type="button" data-lang="en" aria-pressed="true" title="English">EN</button>
+     <button type="button" data-lang="ne" aria-pressed="false" title="नेपाली">नेपाली</button>
+     <button type="button" data-lang="de" aria-pressed="false" title="Deutsch">DE</button>
+     <button type="button" data-lang="es" aria-pressed="false" title="Español">ES</button>
+    </div>
+    <a href="research.html" class="nav-cta"><span data-i18n="nav_research">Research</span> ↗</a>
+    <button class="burger" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+   </div>
+  </div>
+  <div class="mobile" id="mobileMenu">
+   <a href="#home" data-i18n="nav_home">Home</a><a href="#skills" data-i18n="nav_expertise">Expertise</a><a href="#about" data-i18n="nav_about">About</a><a href="#education" data-i18n="nav_education">Education</a><a href="#experience" data-i18n="nav_experience">Experience</a><a href="#contact" data-i18n="nav_contact">Contact</a><a href="research.html" data-i18n="nav_research">Research</a><a href="Kabita_Khatiwada_CV.pdf" download data-i18n="cv">Download CV</a>
+  </div>
+ </div>
+</nav>
+
+<header id="home" class="hero">
+ <div class="wrap hero-grid">
+  <div class="rv">
+   <span class="tag" data-i18n="hero_tag">Public Health · Nutrition · Leadership</span>
+   <h1>Kabita <span>Khatiwada</span></h1>
+   <p class="sub" data-i18n="hero_lead">Empowering healthier communities through public health, nutrition, research and compassionate leadership.</p>
+   <div class="btns">
+    <a href="#about" class="btn main"><span data-i18n="btn_journey">Discover My Journey</span> ↗</a>
+    <a href="research.html" class="btn ghost" data-i18n="btn_research">Explore Research</a>
+    <a href="Kabita_Khatiwada_CV.pdf" download class="btn ghost"><span data-i18n="cv">Download CV</span> ↓</a>
+   </div>
+   <div class="stats">
+    <div class="stat"><b>22<i>+</i></b><small data-i18n="stat_years">Years experience</small></div>
+    <div class="stat"><b>22<i>+</i></b><small data-i18n="stat_articles">Articles published</small></div>
+    <div class="stat"><b>PhD</b><small data-i18n="stat_grad">Graduate</small></div>
+   </div>
+  </div>
+  <div class="portrait-wrap rv">
+   <div class="ring"></div>
+   <div class="arch">
+    <img src="k.png" alt="Portrait of Kabita Khatiwada" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="fallback"><div><b>KK</b><span data-i18n="photo_hint">Add a portrait image named k.png in this folder</span></div></div>
+   </div>
+   <div class="float pos"><small data-i18n="pos_label">Current position</small><strong data-i18n="pos_role">Matron · Nursing Director</strong><span>Manakamana Hospital, Bharatpur</span></div>
+   <div class="seal" data-i18n="seal">People<br>First</div>
+  </div>
+ </div>
+</header>
+
+<section id="skills">
+ <div class="wrap">
+  <div class="head rv">
+   <div><p class="eyebrow" data-i18n="sk_label">What I bring</p><h2 class="title"><span data-i18n="sk_title">Expertise built through experience</span><em>.</em></h2></div>
+   <p class="lead" data-i18n="sk_intro">A multidisciplinary foundation spanning health services, nutrition, research, programme delivery and people-centred leadership.</p>
+  </div>
+  <div class="bento">
+   <article class="card feature rv"><span class="num">01</span><div class="ico">✳</div><h3 data-i18n="s1_t">Public Health & Nutrition</h3><p data-i18n="s1_d">Food security, food safety, nutrition interventions, maternal and child health, nutrition rehabilitation and community wellbeing.</p></article>
+   <article class="card rv"><span class="num">02</span><div class="ico">⌘</div><h3 data-i18n="s2_t">Healthcare Leadership</h3><p data-i18n="s2_d">Nursing services, healthcare systems, hospital operations, human resource management and organizational development.</p></article>
+   <article class="card rv"><span class="num">03</span><div class="ico">⌕</div><h3 data-i18n="s3_t">Research & Evaluation</h3><p data-i18n="s3_d">Research tools and methods, study design, data analysis, monitoring, evaluation and evidence-informed programme planning.</p></article>
+   <article class="card rv"><span class="num">04</span><div class="ico">↗</div><h3 data-i18n="s4_t">Training & Education</h3><p data-i18n="s4_d">Clinical teaching, training of trainers, facilitation, capacity building, workshops and professional mentoring.</p></article>
+   <article class="card rv"><span class="num">05</span><div class="ico">♡</div><h3 data-i18n="s5_t">Community & Social Health</h3><p data-i18n="s5_d">Child rights, psychosocial counselling, family planning, HIV/AIDS, gender-based violence and WASH.</p></article>
+   <article class="card feature rv"><span class="num">06</span><div class="ico">⇄</div><h3 data-i18n="s6_t">Partnership & Coordination</h3><p data-i18n="s6_d">Collaboration with government, NGOs, INGOs, CBOs, development partners and multisectoral stakeholders.</p></article>
+  </div>
+  <div class="chips rv">
+   <span class="chip" data-i18n="c1">Food Security</span><span class="chip">MNHCH</span><span class="chip">SBA</span><span class="chip">HMIS</span><span class="chip">WASH</span><span class="chip" data-i18n="c2">Psychosocial Support</span><span class="chip" data-i18n="c3">Gender & Inclusion</span><span class="chip" data-i18n="c4">Capacity Building</span>
+  </div>
+ </div>
+</section>
+
+<section id="about" class="about">
+ <div class="wrap about-grid">
+  <div class="round rv">
+   <div class="circle">
+    <img src="k.png" alt="Kabita Khatiwada portrait" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="fallback" style="inset:0"><div><b>KK</b>k.png</div></div>
+   </div>
+   <div class="badge"><b data-i18n="b_years">22+ years</b><span data-i18n="b_serving">Serving health & communities</span></div>
+  </div>
+  <div class="rv">
+   <p class="eyebrow" data-i18n="ab_label">The person behind the work</p>
+   <h2 class="title"><span data-i18n="ab_title">About me</span><em>.</em></h2>
+   <p class="big" data-i18n="ab_lead">A compassionate public health and nutrition professional committed to stronger health systems and healthier communities.</p>
+   <p data-i18n="ab_p1">With over 22 years of experience in food security, food safety, nutrition, psychosocial support and health programme management, I have worked across clinical, academic, government and development settings.</p>
+   <p data-i18n="ab_p2">As a trainer, leader and facilitator, I bring expertise in policy development, project management, monitoring and evaluation, and multisectoral collaboration. I am passionate about empowering women and children and improving community health and well-being.</p>
+   <p data-i18n="ab_p3">My professional journey is grounded in partnership, continuous learning and practical action that creates lasting impact.</p>
+   <div class="btns">
+    <a href="https://orcid.org/0009-0006-1815-0623" target="_blank" rel="noopener" class="btn dark">ORCID <span data-i18n="profile">Profile</span> ↗</a>
+    <a href="https://www.researchgate.net/profile/Kabita-Khatiwada-2" target="_blank" rel="noopener" class="btn line">ResearchGate ↗</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="education">
+ <div class="wrap">
+  <div class="head rv"><div><p class="eyebrow" data-i18n="ed_label">Academic foundation</p><h2 class="title"><span data-i18n="ed_title">Education & continuous learning</span><em>.</em></h2></div></div>
+  <div class="edu">
+   <article class="card wide rv"><span class="status" data-i18n="completed">Completed</span><p class="eyebrow" data-i18n="ed_doc">Doctoral studies</p><h3 data-i18n="phd">PhD in Development Studies</h3><p class="muted"><span data-i18n="faculty">Faculty of Humanities, Social Sciences & Law</span><br>Pokhara University</p><p class="muted" data-i18n="focus">Research focus: Food Security and Nutrition</p></article>
+   <article class="card rv"><p class="eyebrow" data-i18n="ed_pg">Postgraduate</p><h3 data-i18n="msn">Master's in Nursing</h3><p class="muted">M.Sc. Nursing</p><hr><h3 data-i18n="mhe">Master's in Health Education</h3><p class="muted">Tribhuvan University (TU)</p></article>
+   <article class="card rv"><p class="eyebrow" data-i18n="ed_ug">Undergraduate</p><h3 data-i18n="bhe">Bachelor's in Health Education</h3><p class="muted">Tribhuvan University (TU)</p><hr><h3 data-i18n="bn">Bachelor's in Nursing</h3><p class="muted">Pokhara University (PU)</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="experience" class="exp">
+ <div class="wrap">
+  <div class="exp-grid">
+   <div class="sticky rv"><p class="eyebrow" data-i18n="ex_label">Leadership & service</p><h2 class="title"><span data-i18n="ex_title">Where I have made an impact</span><em>.</em></h2><p class="lead" style="margin-top:22px" data-i18n="ex_intro">Selected roles across healthcare leadership, public health, education and community development.</p></div>
+   <ol class="tl rv">
+    <li class="now"><span class="date" data-i18n="d_current">Current</span><h3 data-i18n="e1_t">Board Member — Tobacco Control and Prevention</h3><p data-i18n="e1_p">Ministry of Health and Population, Government of Nepal · Kathmandu, Singha Durbar</p></li>
+    <li class="now"><span class="date" data-i18n="d_2023">2023 — Present</span><h3 data-i18n="e2_t">Assistant Professor</h3><p>Balkumari College</p></li>
+    <li class="now"><span class="date" data-i18n="d_2011">March 2011 — Present</span><h3 data-i18n="e3_t">Matron (Nursing Director)</h3><p>Manakamana Hospital Pvt. Ltd. · Bharatpur</p></li>
+    <li><h3 data-i18n="e4_t">Project Manager</h3><p data-i18n="e4_p">Nutritional Rehabilitation Center · Bharatpur Hospital</p></li>
+    <li><h3 data-i18n="e5_t">Health and Nutrition Officer</h3><p data-i18n="e5_p">UNICEF · Far Western Zone, Nepalgunj Base</p></li>
+    <li><h3 data-i18n="e6_t">Lecturer</h3><p data-i18n="e6_p">Kalikamedical and Technical College · Gaidakot, Nawalparasi</p></li>
+    <li><h3 data-i18n="e7_t">Chairperson</h3><p>Mother Child Health Nepal (MOCHEN) · Chitwan</p></li>
+   </ol>
+  </div>
+  <div class="train" id="training">
+   <div class="train-head">
+    <div><p class="eyebrow" data-i18n="tr_eyebrow">Continuous learning</p><h3 data-i18n="tr_label">Selected training & professional development</h3></div>
+    <span class="swipe"><span data-i18n="swipe">Swipe</span> →</span>
+   </div>
+   <div class="tgrid">
+    <article class="tcard"><span class="tn">01</span><p class="tsplit" data-i18n="t1">Skilled Birth Attendance (SBA) — NHTC</p></article>
+    <article class="tcard"><span class="tn">02</span><p class="tsplit" data-i18n="t2">Training of Trainers (TOT) — TITI</p></article>
+    <article class="tcard"><span class="tn">03</span><p class="tsplit" data-i18n="t3">Health Management Information System (HMIS)</p></article>
+    <article class="tcard"><span class="tn">04</span><p class="tsplit" data-i18n="t4">Leadership & Organizational Management — Government & UNICEF</p></article>
+    <article class="tcard"><span class="tn">05</span><p class="tsplit" data-i18n="t5">Community Driven Development — Bala Vikasa PDTC</p></article>
+    <article class="tcard"><span class="tn">06</span><p class="tsplit" data-i18n="t6">TOT CME HIV/AIDS — Ministry of Health</p></article>
+    <article class="tcard"><span class="tn">07</span><p class="tsplit" data-i18n="t7">Micronutrient Initiative TOT</p></article>
+    <article class="tcard"><span class="tn">08</span><p class="tsplit" data-i18n="t8">Multidisciplinary Cancer Management Course</p></article>
+    <article class="tcard"><span class="tn">09</span><p class="tsplit" data-i18n="t9">Critical Care Skills Training (CPR)</p></article>
+    <article class="tcard"><span class="tn">10</span><p class="tsplit" data-i18n="t10">MNH update and EOC monitoring</p></article>
+    <article class="tcard"><span class="tn">11</span><p class="tsplit" data-i18n="t11">PMTCT, MNCH and nutrition orientation</p></article>
+    <article class="tcard"><span class="tn">12</span><p class="tsplit" data-i18n="t12">Dietetics, water, health and sanitation training</p></article>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap">
+  <div class="contact-box rv">
+   <div>
+    <p class="eyebrow" data-i18n="ct_label">Start a conversation</p>
+    <h2><span data-i18n="ct_title">Let's create positive impact</span><em>.</em></h2>
+    <p class="lead" data-i18n="ct_lead">For professional collaboration, research, training and public health initiatives, I welcome your message.</p>
+    <div class="info">
+     <div><small data-i18n="ct_email">Email</small><a href="mailto:kabitakhatiwada664@gmail.com">kabitakhatiwada664@gmail.com</a></div>
+     <div><small data-i18n="ct_aemail">Academic Email</small><a href="mailto:kabita.khatiwada_phdfhss2024@pu.edu.np">kabita.khatiwada_phdfhss2024@pu.edu.np</a></div>
+     <div><small data-i18n="ct_loc">Location</small><span style="font-weight:600" data-i18n="ct_place">Bharatpur-10, Chitwan, Nepal</span></div>
+    </div>
+   </div>
+   <form id="contactForm">
+    <div class="row">
+     <label><span data-i18n="f_name">Your name</span><input required name="name" data-i18n-ph="f_name_ph" placeholder="Full name"></label>
+     <label><span data-i18n="f_email">Your email</span><input required type="email" name="email" placeholder="name@example.com"></label>
+    </div>
+    <label><span data-i18n="f_subject">Subject</span><input required name="subject" data-i18n-ph="f_subject_ph" placeholder="How can we work together?"></label>
+    <label><span data-i18n="f_msg">Message</span><textarea required name="message" rows="5" data-i18n-ph="f_msg_ph" placeholder="Write your message..."></textarea></label>
+    <button type="submit" class="btn main"><span data-i18n="f_send">Send Message</span> ↗</button>
+    <p class="note" id="formNote" data-i18n="f_note">The form opens your email app with the message filled in.</p>
+   </form>
+  </div>
+ </div>
+</section>
+
+<section class="cta">
+ <div class="wrap">
+  <div class="cta-in rv">
+   <div><p class="eyebrow" data-i18n="cta_label">Ideas into impact</p><h2 data-i18n="cta_title">Explore my research & publications.</h2><p data-i18n="cta_p">Read selected publications and explore the complete research profile.</p></div>
+   <a href="research.html" class="btn dark" style="white-space:nowrap"><span data-i18n="cta_btn">View Research</span> ↗</a>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="f-top">
+   <div><div class="f-name">Kabita Khatiwada<i>.</i></div><p class="f-sub" data-i18n="f_tag">Public Health · Nutrition · Development Studies</p></div>
+   <div class="f-links"><a href="#home" data-i18n="nav_home">Home</a><a href="#skills" data-i18n="nav_expertise">Expertise</a><a href="#about" data-i18n="nav_about">About</a><a href="#education" data-i18n="nav_education">Education</a><a href="#experience" data-i18n="nav_experience">Experience</a><a href="research.html" data-i18n="nav_research">Research</a><a href="#contact" data-i18n="nav_contact">Contact</a></div>
+  </div>
+  <div class="f-bot"><p>© <span id="year"></span> Kabita Khatiwada. <span data-i18n="rights">All rights reserved.</span></p><p data-i18n="f_place">Bharatpur, Chitwan, Nepal</p></div>
+ </div>
+</footer>
+
+<script>
+/* Translations — order: [English, Nepali, German, Spanish] */
+const LANGS=['en','ne','de','es'];
+const T={
+page_title:["Kabita Khatiwada | Professional Portfolio","कविता खतिवडा | व्यावसायिक पोर्टफोलियो","Kabita Khatiwada | Berufliches Portfolio","Kabita Khatiwada | Portafolio profesional"],
+meta_desc:["Kabita Khatiwada — public health, nutrition, nursing leadership, research and development.","कविता खतिवडा — जनस्वास्थ्य, पोषण, नर्सिङ नेतृत्व, अनुसन्धान र विकास।","Kabita Khatiwada — öffentliche Gesundheit, Ernährung, Pflegeleitung, Forschung und Entwicklung.","Kabita Khatiwada — salud pública, nutrición, liderazgo en enfermería, investigación y desarrollo."],
+nav_home:["Home","गृहपृष्ठ","Start","Inicio"],
+nav_expertise:["Expertise","विशेषज्ञता","Expertise","Experiencia"],
+nav_about:["About","परिचय","Über mich","Sobre mí"],
+nav_education:["Education","शिक्षा","Ausbildung","Formación"],
+nav_experience:["Experience","अनुभव","Erfahrung","Trayectoria"],
+nav_contact:["Contact","सम्पर्क","Kontakt","Contacto"],
+nav_research:["Research","अनुसन्धान","Forschung","Investigación"],
+cv:["Download CV","सीभी डाउनलोड","Lebenslauf herunterladen","Descargar CV"],
+hero_tag:["Public Health · Nutrition · Leadership","जनस्वास्थ्य · पोषण · नेतृत्व","Öffentliche Gesundheit · Ernährung · Führung","Salud pública · Nutrición · Liderazgo"],
+hero_lead:["Empowering healthier communities through public health, nutrition, research and compassionate leadership.","जनस्वास्थ्य, पोषण, अनुसन्धान र करुणामय नेतृत्वमार्फत स्वस्थ समुदायको निर्माण।","Gesündere Gemeinschaften stärken durch öffentliche Gesundheit, Ernährung, Forschung und einfühlsame Führung.","Impulsando comunidades más saludables mediante la salud pública, la nutrición, la investigación y un liderazgo compasivo."],
+btn_journey:["Discover My Journey","मेरो यात्रा हेर्नुहोस्","Meinen Weg entdecken","Descubre mi trayectoria"],
+btn_research:["Explore Research","अनुसन्धान हेर्नुहोस्","Forschung entdecken","Explorar investigación"],
+stat_years:["Years experience","वर्षको अनुभव","Jahre Erfahrung","Años de experiencia"],
+stat_articles:["Articles published","प्रकाशित लेख","Veröffentlichte Artikel","Artículos publicados"],
+stat_grad:["Graduate","उत्तीर्ण","Absolventin","Graduada"],
+photo_hint:["Add a portrait image named k.png in this folder","यही फोल्डरमा k.png नामको फोटो राख्नुहोस्","Porträtbild mit dem Namen k.png in diesen Ordner legen","Añade una foto llamada k.png en esta carpeta"],
+pos_label:["Current position","हालको पद","Aktuelle Position","Cargo actual"],
+pos_role:["Matron · Nursing Director","म्याट्रोन · नर्सिङ निर्देशक","Matron · Pflegedirektorin","Matrona · Directora de Enfermería"],
+seal:["People<br>First","जनता<br>पहिलो","Mensch<br>zuerst","Personas<br>primero"],
+sk_label:["What I bring","मैले के ल्याउँछु","Was ich mitbringe","Lo que aporto"],
+sk_title:["Expertise built through experience","अनुभवले निर्माण गरेको विशेषज्ञता","Expertise, gewachsen durch Erfahrung","Experiencia construida con la práctica"],
+sk_intro:["A multidisciplinary foundation spanning health services, nutrition, research, programme delivery and people-centred leadership.","स्वास्थ्य सेवा, पोषण, अनुसन्धान, कार्यक्रम सञ्चालन र जनमुखी नेतृत्वमा आधारित बहुविषयक आधार।","Ein multidisziplinäres Fundament aus Gesundheitsdiensten, Ernährung, Forschung, Programmumsetzung und menschenzentrierter Führung.","Una base multidisciplinar que abarca servicios de salud, nutrición, investigación, ejecución de programas y liderazgo centrado en las personas."],
+s1_t:["Public Health & Nutrition","जनस्वास्थ्य र पोषण","Öffentliche Gesundheit & Ernährung","Salud pública y nutrición"],
+s1_d:["Food security, food safety, nutrition interventions, maternal and child health, nutrition rehabilitation and community wellbeing.","खाद्य सुरक्षा, खाद्य सुरक्षितता, पोषण हस्तक्षेप, मातृ तथा बाल स्वास्थ्य, पोषण पुनर्स्थापना र सामुदायिक कल्याण।","Ernährungssicherheit, Lebensmittelsicherheit, Ernährungsinterventionen, Mutter-Kind-Gesundheit, Ernährungsrehabilitation und Wohlbefinden der Gemeinschaft.","Seguridad alimentaria, inocuidad de los alimentos, intervenciones nutricionales, salud materno-infantil, rehabilitación nutricional y bienestar comunitario."],
+s2_t:["Healthcare Leadership","स्वास्थ्य सेवा नेतृत्व","Führung im Gesundheitswesen","Liderazgo sanitario"],
+s2_d:["Nursing services, healthcare systems, hospital operations, human resource management and organizational development.","नर्सिङ सेवा, स्वास्थ्य प्रणाली, अस्पताल सञ्चालन, मानव संसाधन व्यवस्थापन र संगठनात्मक विकास।","Pflegedienste, Gesundheitssysteme, Krankenhausbetrieb, Personalmanagement und Organisationsentwicklung.","Servicios de enfermería, sistemas de salud, gestión hospitalaria, gestión de recursos humanos y desarrollo organizacional."],
+s3_t:["Research & Evaluation","अनुसन्धान र मूल्याङ्कन","Forschung & Evaluation","Investigación y evaluación"],
+s3_d:["Research tools and methods, study design, data analysis, monitoring, evaluation and evidence-informed programme planning.","अनुसन्धान उपकरण र विधि, अध्ययन ढाँचा, तथ्याङ्क विश्लेषण, अनुगमन, मूल्याङ्कन र प्रमाणमा आधारित कार्यक्रम योजना।","Forschungsinstrumente und -methoden, Studiendesign, Datenanalyse, Monitoring, Evaluation und evidenzbasierte Programmplanung.","Herramientas y métodos de investigación, diseño de estudios, análisis de datos, seguimiento, evaluación y planificación de programas basada en evidencia."],
+s4_t:["Training & Education","तालिम र शिक्षा","Schulung & Lehre","Formación y docencia"],
+s4_d:["Clinical teaching, training of trainers, facilitation, capacity building, workshops and professional mentoring.","क्लिनिकल शिक्षण, प्रशिक्षक तालिम, सहजीकरण, क्षमता विकास, कार्यशाला र व्यावसायिक मार्गदर्शन।","Klinische Lehre, Train-the-Trainer, Moderation, Kapazitätsaufbau, Workshops und fachliches Mentoring.","Docencia clínica, formación de formadores, facilitación, fortalecimiento de capacidades, talleres y mentoría profesional."],
+s5_t:["Community & Social Health","सामुदायिक र सामाजिक स्वास्थ्य","Gemeinde- & Sozialgesundheit","Salud comunitaria y social"],
+s5_d:["Child rights, psychosocial counselling, family planning, HIV/AIDS, gender-based violence and WASH.","बाल अधिकार, मनोसामाजिक परामर्श, परिवार नियोजन, एचआईभी/एड्स, लैङ्गिक हिंसा र वास (WASH)।","Kinderrechte, psychosoziale Beratung, Familienplanung, HIV/AIDS, geschlechtsspezifische Gewalt und WASH.","Derechos de la infancia, asesoramiento psicosocial, planificación familiar, VIH/sida, violencia de género y WASH."],
+s6_t:["Partnership & Coordination","साझेदारी र समन्वय","Partnerschaft & Koordination","Alianzas y coordinación"],
+s6_d:["Collaboration with government, NGOs, INGOs, CBOs, development partners and multisectoral stakeholders.","सरकार, गैरसरकारी संस्था, अन्तर्राष्ट्रिय संस्था, समुदायमा आधारित संस्था, विकास साझेदार र बहुक्षेत्रीय सरोकारवालासँग सहकार्य।","Zusammenarbeit mit Regierung, NGOs, INGOs, CBOs, Entwicklungspartnern und multisektoralen Akteuren.","Colaboración con el gobierno, ONG, ONGI, organizaciones comunitarias, socios de desarrollo y actores multisectoriales."],
+c1:["Food Security","खाद्य सुरक्षा","Ernährungssicherheit","Seguridad alimentaria"],
+c2:["Psychosocial Support","मनोसामाजिक सहयोग","Psychosoziale Unterstützung","Apoyo psicosocial"],
+c3:["Gender & Inclusion","लिङ्ग र समावेशीकरण","Gender & Inklusion","Género e inclusión"],
+c4:["Capacity Building","क्षमता विकास","Kapazitätsaufbau","Fortalecimiento de capacidades"],
+b_years:["22+ years","२२+ वर्ष","22+ Jahre","22+ años"],
+b_serving:["Serving health & communities","स्वास्थ्य र समुदायको सेवामा","Im Dienst von Gesundheit & Gemeinschaft","Al servicio de la salud y las comunidades"],
+ab_label:["The person behind the work","कामको पछाडिको व्यक्ति","Der Mensch hinter der Arbeit","La persona detrás del trabajo"],
+ab_title:["About me","मेरो बारेमा","Über mich","Sobre mí"],
+ab_lead:["A compassionate public health and nutrition professional committed to stronger health systems and healthier communities.","सबल स्वास्थ्य प्रणाली र स्वस्थ समुदायप्रति प्रतिबद्ध, करुणामय जनस्वास्थ्य तथा पोषण व्यावसायिक।","Eine einfühlsame Fachfrau für öffentliche Gesundheit und Ernährung, die sich für starke Gesundheitssysteme und gesündere Gemeinschaften einsetzt.","Una profesional compasiva de la salud pública y la nutrición, comprometida con sistemas de salud más sólidos y comunidades más saludables."],
+ab_p1:["With over 22 years of experience in food security, food safety, nutrition, psychosocial support and health programme management, I have worked across clinical, academic, government and development settings.","खाद्य सुरक्षा, खाद्य सुरक्षितता, पोषण, मनोसामाजिक सहयोग र स्वास्थ्य कार्यक्रम व्यवस्थापनमा २२ वर्षभन्दा बढीको अनुभवसहित मैले क्लिनिकल, शैक्षिक, सरकारी र विकास क्षेत्रमा काम गरेकी छु।","Mit über 22 Jahren Erfahrung in Ernährungssicherheit, Lebensmittelsicherheit, Ernährung, psychosozialer Unterstützung und Management von Gesundheitsprogrammen habe ich in klinischen, akademischen, staatlichen und entwicklungspolitischen Kontexten gearbeitet.","Con más de 22 años de experiencia en seguridad alimentaria, inocuidad de los alimentos, nutrición, apoyo psicosocial y gestión de programas de salud, he trabajado en entornos clínicos, académicos, gubernamentales y de desarrollo."],
+ab_p2:["As a trainer, leader and facilitator, I bring expertise in policy development, project management, monitoring and evaluation, and multisectoral collaboration. I am passionate about empowering women and children and improving community health and well-being.","प्रशिक्षक, नेतृत्वकर्ता र सहजकर्ताका रूपमा नीति निर्माण, परियोजना व्यवस्थापन, अनुगमन तथा मूल्याङ्कन र बहुक्षेत्रीय सहकार्यमा मेरो विशेषज्ञता छ। महिला तथा बालबालिकालाई सशक्त बनाउन र सामुदायिक स्वास्थ्य र कल्याण सुधार गर्न म उत्सुक छु।","Als Trainerin, Führungskraft und Moderatorin bringe ich Expertise in Politikentwicklung, Projektmanagement, Monitoring und Evaluation sowie multisektoraler Zusammenarbeit mit. Mir liegt es am Herzen, Frauen und Kinder zu stärken und die Gesundheit und das Wohlbefinden der Gemeinschaft zu verbessern.","Como formadora, líder y facilitadora, aporto experiencia en desarrollo de políticas, gestión de proyectos, seguimiento y evaluación, y colaboración multisectorial. Me apasiona empoderar a mujeres y niños y mejorar la salud y el bienestar de la comunidad."],
+ab_p3:["My professional journey is grounded in partnership, continuous learning and practical action that creates lasting impact.","मेरो व्यावसायिक यात्रा साझेदारी, निरन्तर सिकाइ र दीर्घकालीन प्रभाव पार्ने व्यावहारिक कार्यमा आधारित छ।","Mein beruflicher Weg basiert auf Partnerschaft, kontinuierlichem Lernen und praktischem Handeln mit nachhaltiger Wirkung.","Mi trayectoria profesional se basa en la colaboración, el aprendizaje continuo y la acción práctica que genera un impacto duradero."],
+profile:["Profile","प्रोफाइल","Profil","Perfil"],
+ed_label:["Academic foundation","शैक्षिक आधार","Akademisches Fundament","Base académica"],
+ed_title:["Education & continuous learning","शिक्षा र निरन्तर सिकाइ","Ausbildung & lebenslanges Lernen","Formación y aprendizaje continuo"],
+completed:["Completed","सम्पन्न","Abgeschlossen","Completado"],
+ed_doc:["Doctoral studies","विद्यावारिधि अध्ययन","Promotionsstudium","Estudios doctorales"],
+phd:["PhD in Development Studies","विकास अध्ययनमा विद्यावारिधि (पीएचडी)","Promotion (PhD) in Entwicklungsstudien","Doctorado (PhD) en Estudios del Desarrollo"],
+faculty:["Faculty of Humanities, Social Sciences & Law","मानविकी, सामाजिक विज्ञान तथा कानुन संकाय","Fakultät für Geisteswissenschaften, Sozialwissenschaften & Recht","Facultad de Humanidades, Ciencias Sociales y Derecho"],
+focus:["Research focus: Food Security and Nutrition","अनुसन्धान क्षेत्र: खाद्य सुरक्षा र पोषण","Forschungsschwerpunkt: Ernährungssicherheit und Ernährung","Enfoque de investigación: seguridad alimentaria y nutrición"],
+ed_pg:["Postgraduate","स्नातकोत्तर","Postgradual","Posgrado"],
+msn:["Master's in Nursing","नर्सिङमा स्नातकोत्तर","Master in Pflegewissenschaft","Máster en Enfermería"],
+mhe:["Master's in Health Education","स्वास्थ्य शिक्षामा स्नातकोत्तर","Master in Gesundheitspädagogik","Máster en Educación para la Salud"],
+ed_ug:["Undergraduate","स्नातक","Grundstudium","Grado"],
+bhe:["Bachelor's in Health Education","स्वास्थ्य शिक्षामा स्नातक","Bachelor in Gesundheitspädagogik","Grado en Educación para la Salud"],
+bn:["Bachelor's in Nursing","नर्सिङमा स्नातक","Bachelor in Pflege","Grado en Enfermería"],
+ex_label:["Leadership & service","नेतृत्व र सेवा","Führung & Engagement","Liderazgo y servicio"],
+ex_title:["Where I have made an impact","जहाँ मैले प्रभाव पारेकी छु","Wo ich Wirkung erzielt habe","Dónde he generado impacto"],
+ex_intro:["Selected roles across healthcare leadership, public health, education and community development.","स्वास्थ्य सेवा नेतृत्व, जनस्वास्थ्य, शिक्षा र सामुदायिक विकासका छनोट गरिएका भूमिका।","Ausgewählte Positionen in Gesundheitsführung, öffentlicher Gesundheit, Bildung und Gemeindeentwicklung.","Funciones destacadas en liderazgo sanitario, salud pública, educación y desarrollo comunitario."],
+d_current:["Current","हाल","Aktuell","Actual"],
+d_2023:["2023 — Present","२०२३ — हालसम्म","2023 — heute","2023 — actualidad"],
+d_2011:["March 2011 — Present","मार्च २०११ — हालसम्म","März 2011 — heute","Marzo de 2011 — actualidad"],
+e1_t:["Board Member — Tobacco Control and Prevention","सदस्य — तम्बाकू नियन्त्रण तथा रोकथाम बोर्ड","Vorstandsmitglied — Tabakkontrolle und -prävention","Miembro de la junta — Control y prevención del tabaco"],
+e1_p:["Ministry of Health and Population, Government of Nepal · Kathmandu, Singha Durbar","स्वास्थ्य तथा जनसङ्ख्या मन्त्रालय, नेपाल सरकार · काठमाडौँ, सिंहदरबार","Gesundheits- und Bevölkerungsministerium, Regierung von Nepal · Kathmandu, Singha Durbar","Ministerio de Salud y Población, Gobierno de Nepal · Katmandú, Singha Durbar"],
+e2_t:["Assistant Professor","सहायक प्राध्यापक","Assistenzprofessorin","Profesora asistente"],
+e3_t:["Matron (Nursing Director)","म्याट्रोन (नर्सिङ निर्देशक)","Matron (Pflegedirektorin)","Matrona (Directora de Enfermería)"],
+e4_t:["Project Manager","परियोजना व्यवस्थापक","Projektleiterin","Gerente de proyecto"],
+e4_p:["Nutritional Rehabilitation Center · Bharatpur Hospital","पोषण पुनर्स्थापना केन्द्र · भरतपुर अस्पताल","Ernährungsrehabilitationszentrum · Bharatpur-Krankenhaus","Centro de Rehabilitación Nutricional · Hospital de Bharatpur"],
+e5_t:["Health and Nutrition Officer","स्वास्थ्य तथा पोषण अधिकृत","Referentin für Gesundheit und Ernährung","Oficial de salud y nutrición"],
+e5_p:["UNICEF · Far Western Zone, Nepalgunj Base","युनिसेफ · सुदूरपश्चिम क्षेत्र, नेपालगञ्ज आधार कार्यालय","UNICEF · Fernwestliche Zone, Basis Nepalgunj","UNICEF · Zona Lejano Occidente, base de Nepalgunj"],
+e6_t:["Lecturer","प्रवक्ता","Dozentin","Docente"],
+e6_p:["Kalikamedical and Technical College · Gaidakot, Nawalparasi","कालिका मेडिकल तथा प्राविधिक कलेज · गैँडाकोट, नवलपरासी","Kalika Medical and Technical College · Gaidakot, Nawalparasi","Kalika Medical and Technical College · Gaidakot, Nawalparasi"],
+e7_t:["Chairperson","अध्यक्ष","Vorsitzende","Presidenta"],
+tr_eyebrow:["Continuous learning","निरन्तर सिकाइ","Lebenslanges Lernen","Aprendizaje continuo"],
+swipe:["Swipe","स्वाइप गर्नुहोस्","Wischen","Desliza"],
+tr_label:["Selected training & professional development","छनोट गरिएका तालिम र व्यावसायिक विकास","Ausgewählte Schulungen & berufliche Weiterbildung","Formación y desarrollo profesional seleccionados"],
+t1:["Skilled Birth Attendance (SBA) — NHTC","दक्ष प्रसूतिकर्मी (SBA) — NHTC","Qualifizierte Geburtshilfe (SBA) — NHTC","Atención calificada del parto (SBA) — NHTC"],
+t2:["Training of Trainers (TOT) — TITI","प्रशिक्षक तालिम (TOT) — TITI","Ausbildung von Trainern (TOT) — TITI","Formación de formadores (TOT) — TITI"],
+t3:["Health Management Information System (HMIS)","स्वास्थ्य व्यवस्थापन सूचना प्रणाली (HMIS)","Gesundheitsmanagement-Informationssystem (HMIS)","Sistema de información de gestión sanitaria (HMIS)"],
+t4:["Leadership & Organizational Management — Government & UNICEF","नेतृत्व र संगठनात्मक व्यवस्थापन — सरकार र युनिसेफ","Führung & Organisationsmanagement — Regierung & UNICEF","Liderazgo y gestión organizacional — Gobierno y UNICEF"],
+t5:["Community Driven Development — Bala Vikasa PDTC","समुदायद्वारा सञ्चालित विकास — बाल विकास PDTC","Gemeindegetragene Entwicklung — Bala Vikasa PDTC","Desarrollo impulsado por la comunidad — Bala Vikasa PDTC"],
+t6:["TOT CME HIV/AIDS — Ministry of Health","एचआईभी/एड्स TOT CME — स्वास्थ्य मन्त्रालय","TOT CME HIV/AIDS — Gesundheitsministerium","TOT CME VIH/sida — Ministerio de Salud"],
+t7:["Micronutrient Initiative TOT","सूक्ष्म पोषकतत्त्व पहल TOT","Micronutrient Initiative TOT","TOT de la Iniciativa de Micronutrientes"],
+t8:["Multidisciplinary Cancer Management Course","बहुविषयक क्यान्सर व्यवस्थापन पाठ्यक्रम","Multidisziplinärer Kurs zur Krebsbehandlung","Curso multidisciplinar de manejo del cáncer"],
+t9:["Critical Care Skills Training (CPR)","गहन उपचार सीप तालिम (सीपीआर)","Schulung in Intensivpflege-Fertigkeiten (CPR)","Formación en cuidados críticos (RCP)"],
+t10:["MNH update and EOC monitoring","मातृ तथा नवजात स्वास्थ्य अद्यावधिक र EOC अनुगमन","MNH-Update und EOC-Monitoring","Actualización en salud materno-neonatal y seguimiento de EOC"],
+t11:["PMTCT, MNCH and nutrition orientation","PMTCT, MNCH र पोषण अभिमुखीकरण","Orientierung zu PMTCT, MNCH und Ernährung","Orientación sobre PTMI, SMNI y nutrición"],
+t12:["Dietetics, water, health and sanitation training","आहारविज्ञान, पानी, स्वास्थ्य र सरसफाइ तालिम","Schulung zu Diätetik, Wasser, Gesundheit und Sanitärversorgung","Formación en dietética, agua, salud y saneamiento"],
+ct_label:["Start a conversation","कुराकानी सुरु गरौँ","Lassen Sie uns ins Gespräch kommen","Iniciemos una conversación"],
+ct_title:["Let's create positive impact","सकारात्मक प्रभाव सिर्जना गरौँ","Lassen Sie uns Positives bewirken","Creemos un impacto positivo"],
+ct_lead:["For professional collaboration, research, training and public health initiatives, I welcome your message.","व्यावसायिक सहकार्य, अनुसन्धान, तालिम र जनस्वास्थ्य पहलका लागि तपाईंको सन्देशको स्वागत छ।","Für fachliche Zusammenarbeit, Forschung, Schulungen und Initiativen im Bereich öffentliche Gesundheit freue ich mich über Ihre Nachricht.","Para colaboraciones profesionales, investigación, formación e iniciativas de salud pública, agradezco tu mensaje."],
+ct_email:["Email","इमेल","E-Mail","Correo electrónico"],
+ct_aemail:["Academic Email","शैक्षिक इमेल","Akademische E-Mail","Correo académico"],
+ct_loc:["Location","ठेगाना","Standort","Ubicación"],
+ct_place:["Bharatpur-10, Chitwan, Nepal","भरतपुर-१०, चितवन, नेपाल","Bharatpur-10, Chitwan, Nepal","Bharatpur-10, Chitwan, Nepal"],
+f_name:["Your name","तपाईंको नाम","Ihr Name","Tu nombre"],
+f_name_ph:["Full name","पूरा नाम","Vollständiger Name","Nombre completo"],
+f_email:["Your email","तपाईंको इमेल","Ihre E-Mail","Tu correo"],
+f_subject:["Subject","विषय","Betreff","Asunto"],
+f_subject_ph:["How can we work together?","हामी कसरी सँगै काम गर्न सक्छौँ?","Wie können wir zusammenarbeiten?","¿Cómo podemos trabajar juntos?"],
+f_msg:["Message","सन्देश","Nachricht","Mensaje"],
+f_msg_ph:["Write your message...","आफ्नो सन्देश लेख्नुहोस्...","Schreiben Sie Ihre Nachricht...","Escribe tu mensaje..."],
+f_send:["Send Message","सन्देश पठाउनुहोस्","Nachricht senden","Enviar mensaje"],
+f_note:["The form opens your email app with the message filled in.","फारमले तपाईंको इमेल एप खोल्छ र सन्देश भरिएको हुन्छ।","Das Formular öffnet Ihre E-Mail-App mit ausgefüllter Nachricht.","El formulario abre tu aplicación de correo con el mensaje ya escrito."],
+f_note2:["Your email application should open with your message prepared.","तपाईंको इमेल एप सन्देशसहित खुल्नुपर्छ।","Ihre E-Mail-Anwendung sollte sich mit vorbereiteter Nachricht öffnen.","Tu aplicación de correo debería abrirse con el mensaje preparado."],
+cta_label:["Ideas into impact","विचारबाट प्रभावसम्म","Von Ideen zu Wirkung","De las ideas al impacto"],
+cta_title:["Explore my research & publications.","मेरा अनुसन्धान र प्रकाशनहरू हेर्नुहोस्।","Entdecken Sie meine Forschung & Publikationen.","Explora mi investigación y publicaciones."],
+cta_p:["Read selected publications and explore the complete research profile.","छनोट गरिएका प्रकाशन पढ्नुहोस् र पूर्ण अनुसन्धान प्रोफाइल हेर्नुहोस्।","Lesen Sie ausgewählte Publikationen und entdecken Sie das vollständige Forschungsprofil.","Lee publicaciones seleccionadas y explora el perfil de investigación completo."],
+cta_btn:["View Research","अनुसन्धान हेर्नुहोस्","Forschung ansehen","Ver investigación"],
+f_tag:["Public Health · Nutrition · Development Studies","जनस्वास्थ्य · पोषण · विकास अध्ययन","Öffentliche Gesundheit · Ernährung · Entwicklungsstudien","Salud pública · Nutrición · Estudios del desarrollo"],
+rights:["All rights reserved.","सर्वाधिकार सुरक्षित।","Alle Rechte vorbehalten.","Todos los derechos reservados."],
+f_place:["Bharatpur, Chitwan, Nepal","भरतपुर, चितवन, नेपाल","Bharatpur, Chitwan, Nepal","Bharatpur, Chitwan, Nepal"]
+};
+
+let cur='en';
+function t(k){const a=T[k];return a?a[LANGS.indexOf(cur)]:k}
+function applyLang(l,animate){
+  if(!LANGS.includes(l))l='en';
+  cur=l;const i=LANGS.indexOf(l);
+  document.documentElement.lang=l;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{const a=T[el.dataset.i18n];if(!a)return;
+    if(el.classList.contains('tsplit')){const p=a[i].split(' — ');el.innerHTML=p[0]+(p[1]?'<small>'+p[1]+'</small>':'')}
+    else el.innerHTML=a[i]});
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{const a=T[el.dataset.i18nPh];if(a)el.placeholder=a[i]});
+  document.title=T.page_title[i];
+  const m=document.querySelector('meta[name="description"]');if(m)m.content=T.meta_desc[i];
+  document.querySelectorAll('#langSwitch button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+  try{localStorage.setItem('kk-lang',l)}catch(e){}
+  if(animate){document.body.classList.remove('lang-fade');void document.body.offsetWidth;document.body.classList.add('lang-fade')}
+}
+document.querySelectorAll('#langSwitch button').forEach(b=>b.addEventListener('click',()=>applyLang(b.dataset.lang,true)));
+
+let saved=null;try{saved=localStorage.getItem('kk-lang')}catch(e){}
+const nav=(navigator.language||'en').slice(0,2).toLowerCase();
+applyLang(saved||(LANGS.includes(nav)?nav:'en'),false);
+
+/* Navbar: switch glass tone after leaving the hero */
+const navEl=document.querySelector('.nav');
+const onScroll=()=>navEl.classList.toggle('scrolled',scrollY>60);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* Custom cursor (desktop mouse only) */
+if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const dot=document.createElement('div'),ring=document.createElement('div');
+  dot.className='cur-dot';ring.className='cur-ring';document.body.append(dot,ring);
+  document.documentElement.classList.add('has-cursor');
+  let mx=innerWidth/2,my=innerHeight/2,rx=mx,ry=my,shown=false;
+  addEventListener('mousemove',e=>{
+    mx=e.clientX;my=e.clientY;dot.style.transform=`translate(${mx}px,${my}px)`;
+    if(!shown){shown=true;rx=mx;ry=my;dot.style.opacity=1;ring.style.opacity=1}
+  });
+  (function loop(){rx+=(mx-rx)*.17;ry+=(my-ry)*.17;ring.style.transform=`translate(${rx}px,${ry}px)`;requestAnimationFrame(loop)})();
+  document.addEventListener('mouseover',e=>{
+    const t=e.target;
+    ring.classList.toggle('text',!!t.closest('input,textarea'));
+    ring.classList.toggle('hover',!t.closest('input,textarea')&&!!t.closest('a,button,label,select,.card,.tcard,.chip'));
+  });
+  addEventListener('mousedown',()=>ring.classList.add('down'));
+  addEventListener('mouseup',()=>ring.classList.remove('down'));
+  document.documentElement.addEventListener('mouseleave',()=>{dot.style.opacity=0;ring.style.opacity=0;shown=false});
+}
+
+/* UI */
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('mobileMenu'),btn=document.getElementById('menuBtn');
+btn.addEventListener('click',()=>{const o=menu.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');btn.setAttribute('aria-expanded',false)}));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+document.getElementById('contactForm').addEventListener('submit',e=>{
+  e.preventDefault();const f=new FormData(e.target);
+  const body=encodeURIComponent(`Name: ${f.get('name')}\nEmail: ${f.get('email')}\n\n${f.get('message')}`);
+  location.href=`mailto:kabitakhatiwada664@gmail.com?subject=${encodeURIComponent(f.get('subject'))}&body=${body}`;
+  document.getElementById('formNote').textContent=t('f_note2');
+});
+</script>
+</body>
+</html>
